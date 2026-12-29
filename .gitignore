@@ -1,0 +1,32 @@
+# Build results
+bin/
+obj/
+*.pdb
+*.nupkg
+*.snupkg
+artifacts/
+
+# IDE / editors
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Local game / BepInEx files (do not commit the game or its configs)
+BepInEx/
+CasualtiesUnknown_Data/
