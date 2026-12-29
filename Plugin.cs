@@ -55,14 +55,14 @@ namespace IcepackHyperbolicCooling
                 "HyperbolaShapeSeconds",
                 15f,
                 "Параметр формы гиперболы (в секундах): скорость охлаждения r(t) = C / (t + ShapeSeconds). " +
-                "Меньше — резче охлаждение в начале; больше — плавнее.");
+                "Меньше - резче охлаждение в начале; больше - плавнее.");
 
             RateColorThreshold = Config.Bind(
                 "Indicator",
                 "ColorThresholdDegPerSec",
                 0.1f,
                 "Порог цвета индикатора (°/с). В пределах ±порога индикатор белый, " +
-                "быстрее охлаждение — синий, быстрее нагрев — красный.");
+                "быстрее охлаждение - синий, быстрее нагрев - красный.");
 
             RechargeDurationMultiplier = Config.Bind(
                 "Cooling",
@@ -368,11 +368,11 @@ namespace IcepackHyperbolicCooling
             Color color;
             if (rate < -threshold)
             {
-                color = new Color(0.35f, 0.65f, 1f, 1f); // быстрее охлаждение — синий
+                color = new Color(0.35f, 0.65f, 1f, 1f); // быстрее охлаждение - синий
             }
             else if (rate > threshold)
             {
-                color = new Color(1f, 0.3f, 0.3f, 1f); // быстрее нагрев — красный
+                color = new Color(1f, 0.3f, 0.3f, 1f); // быстрее нагрев - красный
             }
             else
             {
