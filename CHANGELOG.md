@@ -1,27 +1,27 @@
 # Changelog
 
 ## 1.5.0
-- Мод разделён на два независимых плагина:
-  - `IcepackHyperbolicCooling.dll` (версия 1.5.0) - гиперболическое охлаждение компресса и его перезарядка (`SetupItemsPatch`, `ChilledLimbUpdatePatch`);
-  - `ShowTemp.dll` (версия 1.5.0) - индикатор скорости изменения температуры тела (`WoundViewRateIndicatorPatch`), не изменяет `icepack` и механику температуры.
-- Исходники разделены на проекты `src/IcepackHyperbolicCooling` и `src/ShowTemp`, общие свойства сборки вынесены в `Directory.Build.props`, добавлено решение `IcepackHyperbolicCooling.sln`.
-- Настройка индикатора `ColorThresholdDegPerSec` перенесена в конфиг `com.multitool.showtemp.cfg` (секция `Indicator`).
+- Split the mod into two independent plugins:
+  - `IcepackHyperbolicCooling.dll` (version 1.5.0) - hyperbolic Ice Pack cooling and recharge (`SetupItemsPatch`, `ChilledLimbUpdatePatch`);
+  - `ShowTemp.dll` (version 1.5.0) - body temperature change rate indicator (`WoundViewRateIndicatorPatch`), does not change `icepack` or temperature mechanics.
+- Split the source code into the `src/IcepackHyperbolicCooling` and `src/ShowTemp` projects, moved shared build properties to `Directory.Build.props`, and added the `IcepackHyperbolicCooling.sln` solution.
+- Moved the indicator setting `ColorThresholdDegPerSec` to the `com.multitool.showtemp.cfg` config (section `Indicator`).
 
 ## 1.4.0
-- Суммарное охлаждение компресса уменьшено с 3°C до 2°C.
-- Множитель длительности перезарядки уменьшен с 1.25 до 1.15.
+- Reduced total Ice Pack cooling from 3°C to 2°C.
+- Reduced the recharge duration multiplier from 1.25 to 1.15.
 
 ## 1.3.0
-- Перезарядка компресса вынесена в мод: стартует сразу после использования, когда заряд меньше 100%.
-- Длительность перезарядки увеличена относительно ванильной (множитель настраивается).
+- Moved Ice Pack recharge into the mod: it starts immediately after use when the charge is below 100%.
+- Increased recharge duration relative to vanilla (the multiplier is configurable).
 
 ## 1.2.0
-- Индикатор скорости изменения температуры перенесён под температуру тела.
-- Цвет по умолчанию - цвет текста монитора.
+- Moved the temperature change rate indicator below the body temperature.
+- Default color is the monitor text color.
 
 ## 1.1.0
-- Добавлен индикатор скорости изменения температуры тела рядом с температурой.
-- Цветовая индикация: зелёный/обычный в пределах ±0.1°/с, синий при быстром охлаждении, красный при быстром нагреве.
+- Added a body temperature change rate indicator next to the temperature.
+- Color coding: green/normal within ±0.1°C/s, blue for fast cooling, red for fast heating.
 
 ## 1.0.0
-- Первая версия: гиперболическое охлаждение компресса на 3°C за 150 секунд вместо мгновенного -1°C.
+- First version: hyperbolic Ice Pack cooling for 3°C over 150 seconds instead of instant -1°C.
