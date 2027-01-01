@@ -1,8 +1,6 @@
-<Project Sdk="Microsoft.NET.Sdk">
+<Project>
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
-    <AssemblyName>IcepackHyperbolicCooling</AssemblyName>
-    <RootNamespace>IcepackHyperbolicCooling</RootNamespace>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
@@ -51,7 +49,7 @@
   </ItemGroup>
 
   <Target Name="CopyToDist" AfterTargets="Build">
-    <MakeDir Directories="$(MSBuildProjectDirectory)\dist" />
-    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)\dist" />
+    <MakeDir Directories="$(MSBuildProjectDirectory)\..\..\dist" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)\..\..\dist" />
   </Target>
 </Project>

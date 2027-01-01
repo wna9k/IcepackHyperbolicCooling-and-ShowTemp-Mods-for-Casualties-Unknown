@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.0
+- Мод разделён на два независимых плагина:
+  - `IcepackHyperbolicCooling.dll` (версия 1.5.0) - гиперболическое охлаждение компресса и его перезарядка (`SetupItemsPatch`, `ChilledLimbUpdatePatch`);
+  - `ShowTemp.dll` (версия 1.5.0) - индикатор скорости изменения температуры тела (`WoundViewRateIndicatorPatch`), не изменяет `icepack` и механику температуры.
+- Исходники разделены на проекты `src/IcepackHyperbolicCooling` и `src/ShowTemp`, общие свойства сборки вынесены в `Directory.Build.props`, добавлено решение `IcepackHyperbolicCooling.sln`.
+- Настройка индикатора `ColorThresholdDegPerSec` перенесена в конфиг `com.multitool.showtemp.cfg` (секция `Indicator`).
+
 ## 1.4.0
 - Суммарное охлаждение компресса уменьшено с 3°C до 2°C.
 - Множитель длительности перезарядки уменьшен с 1.25 до 1.15.
